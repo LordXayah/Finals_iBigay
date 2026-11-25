@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.0",
+  "users": [
+    {
+      "userId": "USR-1",
+      "fullName": "System Administrator",
+      "email": "admin@ibigay.ph",
+      "phone": "09175550100",
+      "passwordHash": "e86f78a8a3caf0b60d8e74e5942aa6d86dc150cd3c03338aef25b7d2d7e3acc7",
+      "role": "ADMIN",
+      "verified": true,
+      "verifiedBy": "SYSTEM",
+      "address": "Baguio City",
+      "averageRating": 5.0,
+      "ratingCount": 0,
+      "createdAt": "2026-11-25T22:23:21.328651700",
+      "updatedAt": "2026-11-25T22:23:21.328651700"
+    },
+    {
+      "userId": "USR-2",
+      "fullName": "Clarissa Mendoza",
+      "email": "clarissa.mendoza@example.ph",
+      "phone": "09175550102",
+      "passwordHash": "bfcf2bbe9b087cada0c88fa2976ea6cacc4604e5b5e8dc27e10c12c6cfb435f5",
+      "role": "DONOR",
+      "verified": true,
+      "verifiedBy": "USR-1",
+      "address": "Bakakeng Norte, Baguio City",
+      "averageRating": 4.8,
+      "ratingCount": 5,
+      "createdAt": "2026-11-25T22:23:21.328651700",
+      "updatedAt": "2026-11-25T22:23:21.328651700"
+    },
+    {
+      "userId": "USR-3",
+      "fullName": "Marco Villanueva",
+      "email": "marco.villanueva@example.ph",
+      "phone": "09175550103",
+      "passwordHash": "555c6e50d41b17ce7ab99c39c671501a71465c520dee6e706b975f1610d69322",
+      "role": "REQUESTER",
+      "verified": true,
+      "verifiedBy": "USR-1",
+      "address": "Aurora Hill, Baguio City",
+      "averageRating": 4.9,
+      "ratingCount": 4,
+      "createdAt": "2026-11-25T22:23:21.328651700",
+      "updatedAt": "2026-11-25T22:23:21.328651700"
+    },
+    {
+      "userId": "USR-4",
+      "fullName": "Elena Ramos",
+      "email": "elena.ramos@baguiocare.org",
+      "phone": "09175550104",
+      "passwordHash": "7658d201cff9989480d422a9fad0970bd036df504a0baa0ce6e1187df49b2381",
+      "role": "ORG_PARTNER",
+      "orgId": "ORG-1",
+      "verified": true,
+      "verifiedBy": "USR-1",
+      "address": "Session Road, Baguio City",
+      "averageRating": 5.0,
+      "ratingCount": 2,
+      "createdAt": "2026-11-25T22:23:21.328651700",
+      "updatedAt": "2026-11-25T22:23:21.328651700"
+    },
+    {
+      "userId": "USR-5",
+      "fullName": "Gian",
+      "email": "qwerty@gmail.com",
+      "phone": "09123456789",
+      "passwordHash": "2285877fbec4bb1ad6466a6d3596f3a369646db03a02d4f74a2616a50d457a0c",
+      "role": "DONOR",
+      "verified": true,
+      "verifiedBy": "USR-1",
+      "address": "sdfsd",
+      "averageRating": 0.0,
+      "ratingCount": 0,
+      "createdAt": "2026-11-25T22:42:03.249537600",
+      "updatedAt": "2026-11-25T22:44:32.327579900"
+    }
+  ],
+  "organizations": [
+    {
+      "orgId": "ORG-1",
+      "orgName": "Baguio Community Care Network",
+      "orgType": "NGO",
+      "contactEmail": "care@baguiocare.org",
+      "contactPhone": "09175550101",
+      "address": "Session Road, Baguio City",
+      "verified": true,
+      "verifiedBy": "USR-1",
+      "createdAt": "2026-11-25T22:23:21.328651700"
+    }
+  ],
+  "items": [
+    {
+      "itemId": "ITM-1",
+      "donorId": "USR-2",
+      "category": "Study \u0026 Work Supplies",
+      "driveId": "DRV-1",
+      "title": "Adjustable Desk Lamp",
+      "description": "Warm LED study lamp in good working condition with original adapter.",
+      "condition": "GOOD",
+      "estimatedValue": 850.0,
+      "pickupLocation": "Bakakeng Norte, Baguio City",
+      "photoReference": "photos/desk-lamp-01.jpg",
+      "status": "AVAILABLE",
+      "flagged": false,
+      "flagReason": "",
+      "postedAt": "2026-11-25T22:23:21.328651700",
+      "updatedAt": "2026-11-25T22:23:21.328651700"
+    }
+  ],
+  "requests": [],
+  "schedules": [],
+  "ratings": [],
+  "donationDrives": [
+    {
+      "driveId": "DRV-1",
+      "orgId": "ORG-1",
+      "title": "Back-to-School Study Kit Drive",
+      "description": "Collecting gently used desks, lamps, backpacks, and reference books for local students.",
+      "startDate": "2026-11-01",
+      "endDate": "2026-12-15",
+      "location": "Barangay Hall, Session Road, Baguio City",
+      "status": "ACTIVE",
+      "createdAt": "2026-11-25T22:23:21.328651700"
+    }
+  ],
+  "notifications": [
+    {
+      "notificationId": "NOTIF-1",
+      "recipientId": "USR-1",
+      "message": "New account pending verification: Gian (DONOR)",
+      "read": false,
+      "createdAt": "2026-11-25T22:42:03.282308700"
+    },
+    {
+      "notificationId": "NOTIF-2",
+      "recipientId": "USR-5",
+      "message": "Your iBigay account has been verified by an administrator.",
+      "read": false,
+      "createdAt": "2026-11-25T22:44:32.333666200"
+    }
+  ]
+}
